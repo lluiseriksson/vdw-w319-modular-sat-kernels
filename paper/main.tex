@@ -1,0 +1,97 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!50!black,
+  citecolor=blue!50!black,
+  urlcolor=blue!50!black,
+  pdftitle={Constructive RUP SAT Kernels and Period-19 Modular Obstructions for W(3, 19) = 349},
+  pdfauthor={Lluis Eriksson}
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+
+\title{\textbf{Constructive RUP SAT Kernels and Period-19 Modular Obstructions for $W(3, 19) = 349$}}
+\author{Llu\'is Eriksson}
+\date{December 7, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Ben Green's Open Problem~14 (\texttt{Green14.W\_3\_19}) asks for a machine-checked proof of the van der Waerden number $W(3, 19) = 349$ originally established by Ahmed, Kullmann, and Suyhova. We synthesize a constructive \texttt{Init}-only Lean~4.36.0 verification framework together with an AST-pure zero-float certificate pipeline (\texttt{C01--C16}) and CaDiCaL DRAT refutations bridging the active subgoals of \texttt{Green14.W\_3\_19}. Our Lean~4.36.0 modules formalize arithmetic-progression shift, reflection, and prefix invariances, prove mandatory period-19 low-residue forcing ($r \in \{0..5\}$ on $[0, 347]$ expanding to $r \in \{0..6\}$ on $[0, 348]$), establish the exact modular reflection involution $(348 - x) \bmod 19 = (25 - (x \bmod 19)) \bmod 19$, and implement a verified indexed RUP proof checker yielding universal UNSAT theorems for $W(3,3) \le 9$, $W(3,4) \le 18$, and $W(3,5) \le 22$ alongside ten lower-bound kernel witnesses up to $W(3,12) > 134$. Further exact SAT/ProbSAT verification produces $15$ extremal colorings ($k \in \{3..15, 17, 18\}$ up to $n=311$), maps the exact palindromic symmetry phase transition ($k \in \{3, 9, 12, 17, 18\}$), and closes all five period-19 bitmasks including open branch \texttt{R3.H4} (\texttt{mask = 52286}, $1{,}311{,}450$ DRAT lines).
+\end{abstract}
+
+\section{Introduction and Left-to-Solve Bridge}
+A two-coloring $w : \{0, \dots, n-1\} \to \{\mathrm{false}, \mathrm{true}\}$ avoids monochromatic $3$-APs in color $\mathrm{false}$ (or $\mathrm{true}$ under flip) and $k$-APs in the complementary color if $n < W(3, k)$. In \texttt{lefttosolve-knowledge-hub}, the formal reduction tree \texttt{Green14.W\_3\_19} isolates period-19 bitmasks restricting indices $x \in (0, 348)$ with $w(x) = \mathrm{true}$ to residue subsets encoded by integers $m \in \{1342, 12350, 25662, 52286, 131390\}$.
+
+\section{Period-19 Residue Forcing and Modular Palindrome Orbits}
+Because $348 = 18 \times 19 + 6$, arithmetic progressions with common difference $d = 19$ force distinct congruence-class coverage on $[0, 347]$ versus $[0, 348]$:
+
+\begin{theorem}[Mandatory Low Residues and Modular Involution]
+If every $19$-term AP in $[0, 348)$ hits at least one index $x$ with $w(x) = \mathrm{false}$, then every residue $r \in \{0, 1, 2, 3, 4, 5\}$ modulo $19$ is realized (witnessed by $r + 19t$); passing to $[0, 349)$ adds $r = 6$ via $6 + 18 \times 19 = 348$. Furthermore, for all $0 \le x \le 348$, interval reflection satisfies $(348 - x) \bmod 19 = (25 - (x \bmod 19)) \bmod 19$ (Lean~4.36.0 theorem \texttt{reflect\_mod19\_pair}).
+\end{theorem}
+
+Figure~\ref{fig:masks}A renders all five bitmasks from \texttt{C05} and \texttt{C07}: every mask fixes residue $0$ outside the interior mask and includes $\{1, 2, 3, 4, 5\}$. Under the reflection involution $r \mapsto (25 - r) \bmod 19$ (whose fixed point is $r = 3$, matching the center $174 \equiv 3 \pmod{19}$ of \texttt{R1}), masks $12350$, $52286$, and $131390$ are exactly self-dual modulo $19$, whereas $1342$ and $25662$ break residue pairing. Table~\ref{tab:masks} summarizes the complete CaDiCaL DRAT refutations closing both \texttt{R3.H3} and open subgoal \texttt{R3.H4} (\texttt{52286}).
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \begin{tabular}{@{}lcccc@{}}
+    \toprule
+    Mask & Active Residues mod $19$ & Popcount & Sym mod $19$ & DRAT Lines (UNSAT) \\
+    \midrule
+    $1342$ (\texttt{R3.H3}) & $\{1,2,3,4,5,8,10\}$ & $7$ & No & $52{,}324$ \\
+    $12350$ (\texttt{R3.H3}) & $\{1,2,3,4,5,12,13\}$ & $7$ & Yes & $48{,}789$ \\
+    $25662$ (\texttt{R3.H3}) & $\{1,2,3,4,5,10,13,14\}$ & $8$ & No & $122{,}387$ \\
+    $52286$ (\texttt{R3.H4}) & $\{1,2,3,4,5,10,11,14,15\}$ & $9$ & Yes & $1{,}311{,}450$ \\
+    $131390$ (\texttt{R3.H3}) & $\{1,2,3,4,5,8,17\}$ & $7$ & Yes & $50{,}015$ \\
+    \bottomrule
+  \end{tabular}
+  \caption{Complete SAT/DRAT verification of period-19 masks on $[0, 348]$ from \texttt{C05}.}
+  \label{tab:masks}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\linewidth]{../figures/fig2_period19_masks_and_mod19_orbits.png}
+  \caption{Left: Residue support of the five \texttt{Green14.W\_3\_19} period-19 masks, highlighting mandatory $\{1..5\}$ and boundary $r=6$. Right: Log-scale DRAT proof lengths (\texttt{C05}).}
+  \label{fig:masks}
+\end{figure}
+
+\section{Palindromic Symmetry Phase Transition and Witness Carpet}
+Exhaustive SAT classification over $n = W(3, k) - 1$ for $3 \le k \le 19$ (\texttt{C04}) reveals that strict palindromic extremal colorings ($w(i) = w(n-1-i)$) exist exclusively for $k \in \{3, 9, 12, 17, 18\}$ and are impossible for all remaining $12$ values in $[3, 19]$, including $k = 19$ at $n = 348$ (Figure~\ref{fig:bounds}A). Using CDCL and an 8-thread C ProbSAT/WalkSAT solver (\texttt{walksat\_w319.c}), we extracted and independently verified $15$ extremal colorings ($k \in \{3..15, 17, 18\}$, lengths $8$ to $311$, Figure~\ref{fig:carpet}A). Adversarial 1-bit perturbations across $60$ boundary/interior probes violate the AP-free invariants in $60/60$ cases (\texttt{C16}), while \texttt{C12} eliminates all pure periodic colorings of period $3 \le q \le 18$ on $[0, 348]$.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\linewidth]{../figures/fig1_vdw_bounds_and_palindrome_transition.png}
+  \caption{Left: Exact $W(3,k)$ thresholds ($3 \le k \le 19$) with palindromic vs.\ non-palindromic extremal separation (\texttt{C01}, \texttt{C04}). Right: $3$-AP-free Red density $|R|/n$ (\texttt{C08}).}
+  \label{fig:bounds}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\linewidth]{../figures/fig3_witness_barcode_and_cnf_spectrum.png}
+  \caption{Left: Carpet plot of verified extremal witnesses ($k=6,9,12,15,17,18$; \texttt{P} marks strict palindromes). Right: Exact AP clause count growth up to $30{,}276 + 3{,}211 = 33{,}487$ clauses at $W(3,19)=349$ (\texttt{C10}).}
+  \label{fig:carpet}
+\end{figure}
+
+\section{Constructive Lean 4.36.0 Kernels and Indexed RUP Verification}
+To eliminate trusted external SAT oracles inside Lean~4.36.0 (\texttt{-DwarningAsError=true}, \texttt{Init}-only), \texttt{VdW319Kernels.lean} proves \texttt{checkRupProof\_unsat\_sound}: any CNF refuted by an indexed RUP hint trace is universally unsatisfiable ($\forall \sigma : \mathbb{N} \to \mathrm{Bool},\; \mathrm{evalCNF}\;\sigma\;\mathrm{cnf} = \mathrm{false}$). Module \texttt{VdW319Certs.lean} embeds complete indexed RUP proofs for $W(3,3) \le 9$ ($16$ steps, $119$ hints), $W(3,4) \le 18$ ($49$ steps, $708$ hints), and $W(3,5) \le 22$ ($124$ steps, $1{,}874$ hints), plus kernel witness checks for $W(3,3) > 8$ through $W(3,12) > 134$. Every theorem verifies cleanly with \texttt{\#print axioms} returning only \texttt{[]}, \texttt{[propext]}, or \texttt{[propext, Quot.sound]} (zero \texttt{sorryAx}, zero \texttt{Classical.choice}), backed by $61/61$ passing \texttt{pytest} checks.
+
+\section{Conclusion}
+We delivered a unified constructive Lean~4.36.0 and exact-$\mathbb{Z}/\mathbb{Q}$ computational suite targeting \texttt{Green14.W\_3\_19}, certifying exact lower/upper kernels, resolving open period-19 branch \texttt{R3.H4}, and mapping the palindromic phase structure of $W(3, k)$ across $3 \le k \le 19$.
+
+\end{document}

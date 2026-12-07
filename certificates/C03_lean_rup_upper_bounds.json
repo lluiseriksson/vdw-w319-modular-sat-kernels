@@ -1,0 +1,35 @@
+{
+  "all_verified": true,
+  "certificate_id": "C03",
+  "proof_count": 3,
+  "records": [
+    {
+      "init_clauses": 32,
+      "k": 3,
+      "n": 9,
+      "name": "W_3_3",
+      "rup_steps": 16,
+      "total_hints": 119,
+      "verified_unsat_exact": true
+    },
+    {
+      "init_clauses": 117,
+      "k": 4,
+      "n": 18,
+      "name": "W_3_4",
+      "rup_steps": 49,
+      "total_hints": 708,
+      "verified_unsat_exact": true
+    },
+    {
+      "init_clauses": 160,
+      "k": 5,
+      "n": 22,
+      "name": "W_3_5",
+      "rup_steps": 124,
+      "total_hints": 1874,
+      "verified_unsat_exact": true
+    }
+  ],
+  "title": "Exact Integer Verification of Lean-Embedded Indexed RUP Refutations"
+}

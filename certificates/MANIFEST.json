@@ -1,0 +1,71 @@
+{
+  "certificate_count": 16,
+  "certificates": {
+    "C01_vdw_exact_bounds_table.json": {
+      "bytes": 2713,
+      "sha256": "a63ad796ad95334511e9a52d94df2304d8fc7b1129fda967cff7d63967674739"
+    },
+    "C02_verified_lower_witnesses.json": {
+      "bytes": 6301,
+      "sha256": "f118a929ab1606ff4ade1b803e92fc863edd9eed96c016206eb08883e3c7e1ea"
+    },
+    "C03_lean_rup_upper_bounds.json": {
+      "bytes": 703,
+      "sha256": "230e92c89e9bdb30f0b9a73a1842b28dfa0826350d3f296736ad031ac9c578f7"
+    },
+    "C04_palindrome_symmetry_phase_transition.json": {
+      "bytes": 1742,
+      "sha256": "bb2c5048dbea5b46646210c7c46743914515d8a2b5ef81324e6ac145ddb1822b"
+    },
+    "C05_green14_period19_masks_unsat.json": {
+      "bytes": 2093,
+      "sha256": "e5c21765bf8beca6ddb77793a84e45841435dadb33ee713f2948c4bdbeef5c1c"
+    },
+    "C06_mandatory_low_residues_348_349.json": {
+      "bytes": 3222,
+      "sha256": "e43ba5e342ead05fb42fe94011e69454d7beccff1a50a63d2f4aafeb54989268"
+    },
+    "C07_mod19_reflection_orbits.json": {
+      "bytes": 1331,
+      "sha256": "705e179f0ee3e22daf83cd26f76e091caa735524bd013318a9d60980b1f4b828"
+    },
+    "C08_ap3_density_spectrum.json": {
+      "bytes": 1966,
+      "sha256": "f912f7831fe9bd98af06fa21803bacd7cefeeb91beb6f590f6169dbfe99687f8"
+    },
+    "C09_center_gap_r1_analysis.json": {
+      "bytes": 2056,
+      "sha256": "97cb056564ba56d8dce4e8a3843d49fe0d6703ef00246389f6ea271c9616cb40"
+    },
+    "C10_cnf_clause_spectrum.json": {
+      "bytes": 2243,
+      "sha256": "8432d9325c7c4e4d72dd01f965f14aec1a4c6ef56f15dcddf4f3b3c311b5294e"
+    },
+    "C11_exact_upper_unsat_stats.json": {
+      "bytes": 906,
+      "sha256": "7d419ed0429f8df473a213d79705ac35abfae91043ec93ca9a258535c88e91ca"
+    },
+    "C12_modular_periodicity_barriers.json": {
+      "bytes": 1310,
+      "sha256": "7b601bbf36549a54d62933256f869ebd3a28e07a09b55d46459a849634a128ff"
+    },
+    "C13_shift_reflection_invariance.json": {
+      "bytes": 1771,
+      "sha256": "12003ec6f4df99986491f5423f1a32b6b07112ea8d1065bea955295eb0b49644"
+    },
+    "C14_schur_vs_vdw_triples.json": {
+      "bytes": 1565,
+      "sha256": "2e9d46af3b47b54ec18eb7c1173d9487fc6c307f053d76ef37a02763884f17e8"
+    },
+    "C15_lts_green14_w319_metadata.json": {
+      "bytes": 326,
+      "sha256": "1bf7b6ca022af1f8bb412b7d5dce87a75251762da95194895c2262c2d7161e21"
+    },
+    "C16_adversarial_witness_perturbation.json": {
+      "bytes": 1460,
+      "sha256": "be193c3a9f7ab5078c1ca5033058419917168e448cd1dff478f1945ff582c2e0"
+    }
+  },
+  "project": "vdw-w319-modular-sat-kernels",
+  "zero_float_exact_q": true
+}

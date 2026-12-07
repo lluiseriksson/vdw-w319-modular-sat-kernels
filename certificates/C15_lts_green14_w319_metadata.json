@@ -1,0 +1,13 @@
+{
+  "certificate_id": "C15",
+  "constructive_init_only": true,
+  "lean_modules": [
+    "VdW319Kernels",
+    "VdW319Certs"
+  ],
+  "lts_problem_id": "Green14.W_3_19",
+  "lts_statement": "W(3, 19) = 349",
+  "no_classical_choice": true,
+  "title": "Left-to-Solve Bridge Metadata for Green14.W_3_19",
+  "zero_float_policy": true
+}

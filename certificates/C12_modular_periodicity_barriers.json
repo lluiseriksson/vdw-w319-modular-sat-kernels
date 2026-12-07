@@ -1,0 +1,71 @@
+{
+  "all_infeasible": true,
+  "certificate_id": "C12",
+  "records": [
+    {
+      "period_q": 3,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 4,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 5,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 6,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 7,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 8,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 9,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 10,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 11,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 12,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 13,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 14,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 15,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 16,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 17,
+      "periodic_349_feasible": false
+    },
+    {
+      "period_q": 18,
+      "periodic_349_feasible": false
+    }
+  ],
+  "title": "Pure Modular Periodicity Impossibility on [0..348] for Periods 3 <= q <= 18"
+}

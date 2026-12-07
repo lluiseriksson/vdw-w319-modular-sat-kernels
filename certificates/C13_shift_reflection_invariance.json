@@ -1,0 +1,97 @@
+{
+  "all_invariant": true,
+  "certificate_id": "C13",
+  "records": [
+    {
+      "half_prefix_valid": true,
+      "k": 3,
+      "n": 8,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 4,
+      "n": 17,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 5,
+      "n": 21,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 6,
+      "n": 31,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 7,
+      "n": 45,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 8,
+      "n": 57,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 9,
+      "n": 76,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 10,
+      "n": 96,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 11,
+      "n": 113,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 12,
+      "n": 134,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 13,
+      "n": 159,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 14,
+      "n": 185,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 15,
+      "n": 217,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 17,
+      "n": 278,
+      "reflection_valid": true
+    },
+    {
+      "half_prefix_valid": true,
+      "k": 18,
+      "n": 311,
+      "reflection_valid": true
+    }
+  ],
+  "title": "Interval Reflection and Prefix Truncation Invariance Across Verified Witnesses"
+}

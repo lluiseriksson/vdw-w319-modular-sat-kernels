@@ -1,0 +1,98 @@
+{
+  "certificate_id": "C16",
+  "records": [
+    {
+      "broken_count": 4,
+      "k": 3,
+      "n": 8,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 4,
+      "n": 17,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 5,
+      "n": 21,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 6,
+      "n": 31,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 7,
+      "n": 45,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 8,
+      "n": 57,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 9,
+      "n": 76,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 10,
+      "n": 96,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 11,
+      "n": 113,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 12,
+      "n": 134,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 13,
+      "n": 159,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 14,
+      "n": 185,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 15,
+      "n": 217,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 17,
+      "n": 278,
+      "probes": 4
+    },
+    {
+      "broken_count": 4,
+      "k": 18,
+      "n": 311,
+      "probes": 4
+    }
+  ],
+  "title": "Adversarial 1-Bit Mutation Rigidity Probe on Verified Witnesses",
+  "total_broken": 60,
+  "total_probes": 60
+}

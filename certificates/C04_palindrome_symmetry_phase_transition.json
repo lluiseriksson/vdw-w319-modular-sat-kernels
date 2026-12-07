@@ -1,0 +1,112 @@
+{
+  "certificate_id": "C04",
+  "non_palindromic_k_values": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    19
+  ],
+  "palindromic_k_values": [
+    3,
+    9,
+    12,
+    17,
+    18
+  ],
+  "records": [
+    {
+      "k": 3,
+      "n": 8,
+      "strict_palindrome_exists": true
+    },
+    {
+      "k": 4,
+      "n": 17,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 5,
+      "n": 21,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 6,
+      "n": 31,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 7,
+      "n": 45,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 8,
+      "n": 57,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 9,
+      "n": 76,
+      "strict_palindrome_exists": true
+    },
+    {
+      "k": 10,
+      "n": 96,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 11,
+      "n": 113,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 12,
+      "n": 134,
+      "strict_palindrome_exists": true
+    },
+    {
+      "k": 13,
+      "n": 159,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 14,
+      "n": 185,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 15,
+      "n": 217,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 16,
+      "n": 237,
+      "strict_palindrome_exists": false
+    },
+    {
+      "k": 17,
+      "n": 278,
+      "strict_palindrome_exists": true
+    },
+    {
+      "k": 18,
+      "n": 311,
+      "strict_palindrome_exists": true
+    },
+    {
+      "k": 19,
+      "n": 348,
+      "strict_palindrome_exists": false
+    }
+  ],
+  "title": "Strict Palindromic Symmetry Phase Transition in W(3, k) - 1 (3 <= k <= 19)"
+}

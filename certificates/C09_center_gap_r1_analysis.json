@@ -1,0 +1,98 @@
+{
+  "center": 174,
+  "center_mod_19": 3,
+  "certificate_id": "C09",
+  "records": [
+    {
+      "j": 1,
+      "left": 173,
+      "midpoint": 174,
+      "mod19_left": 2,
+      "mod19_right": 4,
+      "outer_left_3ap_blocked": 171,
+      "outer_right_3ap_blocked": 177,
+      "right": 175
+    },
+    {
+      "j": 2,
+      "left": 172,
+      "midpoint": 174,
+      "mod19_left": 1,
+      "mod19_right": 5,
+      "outer_left_3ap_blocked": 168,
+      "outer_right_3ap_blocked": 180,
+      "right": 176
+    },
+    {
+      "j": 3,
+      "left": 171,
+      "midpoint": 174,
+      "mod19_left": 0,
+      "mod19_right": 6,
+      "outer_left_3ap_blocked": 165,
+      "outer_right_3ap_blocked": 183,
+      "right": 177
+    },
+    {
+      "j": 4,
+      "left": 170,
+      "midpoint": 174,
+      "mod19_left": 18,
+      "mod19_right": 7,
+      "outer_left_3ap_blocked": 162,
+      "outer_right_3ap_blocked": 186,
+      "right": 178
+    },
+    {
+      "j": 5,
+      "left": 169,
+      "midpoint": 174,
+      "mod19_left": 17,
+      "mod19_right": 8,
+      "outer_left_3ap_blocked": 159,
+      "outer_right_3ap_blocked": 189,
+      "right": 179
+    },
+    {
+      "j": 6,
+      "left": 168,
+      "midpoint": 174,
+      "mod19_left": 16,
+      "mod19_right": 9,
+      "outer_left_3ap_blocked": 156,
+      "outer_right_3ap_blocked": 192,
+      "right": 180
+    },
+    {
+      "j": 7,
+      "left": 167,
+      "midpoint": 174,
+      "mod19_left": 15,
+      "mod19_right": 10,
+      "outer_left_3ap_blocked": 153,
+      "outer_right_3ap_blocked": 195,
+      "right": 181
+    },
+    {
+      "j": 8,
+      "left": 166,
+      "midpoint": 174,
+      "mod19_left": 14,
+      "mod19_right": 11,
+      "outer_left_3ap_blocked": 150,
+      "outer_right_3ap_blocked": 198,
+      "right": 182
+    },
+    {
+      "j": 9,
+      "left": 165,
+      "midpoint": 174,
+      "mod19_left": 13,
+      "mod19_right": 12,
+      "outer_left_3ap_blocked": 147,
+      "outer_right_3ap_blocked": 201,
+      "right": 183
+    }
+  ],
+  "title": "Symmetry Gap Forcing Around Center c = 174 in [0..348]"
+}

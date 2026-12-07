@@ -1,0 +1,125 @@
+{
+  "certificate_id": "C10",
+  "records": [
+    {
+      "clauses_3ap": 16,
+      "clauses_kap": 16,
+      "k": 3,
+      "n": 9,
+      "total_clauses": 32
+    },
+    {
+      "clauses_3ap": 72,
+      "clauses_kap": 45,
+      "k": 4,
+      "n": 18,
+      "total_clauses": 117
+    },
+    {
+      "clauses_3ap": 110,
+      "clauses_kap": 50,
+      "k": 5,
+      "n": 22,
+      "total_clauses": 160
+    },
+    {
+      "clauses_3ap": 240,
+      "clauses_kap": 87,
+      "k": 6,
+      "n": 32,
+      "total_clauses": 327
+    },
+    {
+      "clauses_3ap": 506,
+      "clauses_kap": 154,
+      "k": 7,
+      "n": 46,
+      "total_clauses": 660
+    },
+    {
+      "clauses_3ap": 812,
+      "clauses_kap": 212,
+      "k": 8,
+      "n": 58,
+      "total_clauses": 1024
+    },
+    {
+      "clauses_3ap": 1444,
+      "clauses_kap": 333,
+      "k": 9,
+      "n": 77,
+      "total_clauses": 1777
+    },
+    {
+      "clauses_3ap": 2304,
+      "clauses_kap": 475,
+      "k": 10,
+      "n": 97,
+      "total_clauses": 2779
+    },
+    {
+      "clauses_3ap": 3192,
+      "clauses_kap": 594,
+      "k": 11,
+      "n": 114,
+      "total_clauses": 3786
+    },
+    {
+      "clauses_3ap": 4489,
+      "clauses_kap": 762,
+      "k": 12,
+      "n": 135,
+      "total_clauses": 5251
+    },
+    {
+      "clauses_3ap": 6320,
+      "clauses_kap": 988,
+      "k": 13,
+      "n": 160,
+      "total_clauses": 7308
+    },
+    {
+      "clauses_3ap": 8556,
+      "clauses_kap": 1239,
+      "k": 14,
+      "n": 186,
+      "total_clauses": 9795
+    },
+    {
+      "clauses_3ap": 11772,
+      "clauses_kap": 1590,
+      "k": 15,
+      "n": 218,
+      "total_clauses": 13362
+    },
+    {
+      "clauses_3ap": 14042,
+      "clauses_kap": 1770,
+      "k": 16,
+      "n": 238,
+      "total_clauses": 15812
+    },
+    {
+      "clauses_3ap": 19321,
+      "clauses_kap": 2295,
+      "k": 17,
+      "n": 279,
+      "total_clauses": 21616
+    },
+    {
+      "clauses_3ap": 24180,
+      "clauses_kap": 2709,
+      "k": 18,
+      "n": 312,
+      "total_clauses": 26889
+    },
+    {
+      "clauses_3ap": 30276,
+      "clauses_kap": 3211,
+      "k": 19,
+      "n": 349,
+      "total_clauses": 33487
+    }
+  ],
+  "title": "Exact AP Clause Counts at Extremal Thresholds n = W(3, k) (3 <= k <= 19)"
+}

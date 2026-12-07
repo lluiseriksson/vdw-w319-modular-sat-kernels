@@ -1,0 +1,49 @@
+{
+  "all_exact": true,
+  "certificate_id": "C11",
+  "records": [
+    {
+      "W_3_k": 9,
+      "drat_lines_at_W": 19,
+      "k": 3,
+      "n_minus_1_sat": true,
+      "n_unsat": true
+    },
+    {
+      "W_3_k": 18,
+      "drat_lines_at_W": 65,
+      "k": 4,
+      "n_minus_1_sat": true,
+      "n_unsat": true
+    },
+    {
+      "W_3_k": 22,
+      "drat_lines_at_W": 171,
+      "k": 5,
+      "n_minus_1_sat": true,
+      "n_unsat": true
+    },
+    {
+      "W_3_k": 32,
+      "drat_lines_at_W": 666,
+      "k": 6,
+      "n_minus_1_sat": true,
+      "n_unsat": true
+    },
+    {
+      "W_3_k": 46,
+      "drat_lines_at_W": 4129,
+      "k": 7,
+      "n_minus_1_sat": true,
+      "n_unsat": true
+    },
+    {
+      "W_3_k": 58,
+      "drat_lines_at_W": 10582,
+      "k": 8,
+      "n_minus_1_sat": true,
+      "n_unsat": true
+    }
+  ],
+  "title": "Exact SAT/UNSAT Threshold Verification for W(3, 3)..W(3, 8)"
+}

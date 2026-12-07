@@ -1,0 +1,90 @@
+{
+  "all_sums_eq_6_mod_19": true,
+  "certificate_id": "C07",
+  "fixed_point": [
+    3
+  ],
+  "orbit_count": 10,
+  "orbits": [
+    {
+      "is_fixed_point": false,
+      "orbit": [
+        0,
+        6
+      ],
+      "sum_mod_19": 6
+    },
+    {
+      "is_fixed_point": false,
+      "orbit": [
+        1,
+        5
+      ],
+      "sum_mod_19": 6
+    },
+    {
+      "is_fixed_point": false,
+      "orbit": [
+        2,
+        4
+      ],
+      "sum_mod_19": 6
+    },
+    {
+      "is_fixed_point": true,
+      "orbit": [
+        3
+      ],
+      "sum_mod_19": 6
+    },
+    {
+      "is_fixed_point": false,
+      "orbit": [
+        7,
+        18
+      ],
+      "sum_mod_19": 6
+    },
+    {
+      "is_fixed_point": false,
+      "orbit": [
+        8,
+        17
+      ],
+      "sum_mod_19": 6
+    },
+    {
+      "is_fixed_point": false,
+      "orbit": [
+        9,
+        16
+      ],
+      "sum_mod_19": 6
+    },
+    {
+      "is_fixed_point": false,
+      "orbit": [
+        10,
+        15
+      ],
+      "sum_mod_19": 6
+    },
+    {
+      "is_fixed_point": false,
+      "orbit": [
+        11,
+        14
+      ],
+      "sum_mod_19": 6
+    },
+    {
+      "is_fixed_point": false,
+      "orbit": [
+        12,
+        13
+      ],
+      "sum_mod_19": 6
+    }
+  ],
+  "title": "Exact Palindromic Involution Orbits r <-> (348 - r) mod 19"
+}

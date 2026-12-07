@@ -1,0 +1,106 @@
+{
+  "all_unsat": true,
+  "certificate_id": "C05",
+  "mask_count": 5,
+  "records": [
+    {
+      "allowed_residues_mod_19": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        10
+      ],
+      "covers_1_to_5": true,
+      "drat_proof_lines": 52324,
+      "lts_branch": "R3.H3 (solved)",
+      "mask": 1342,
+      "mod19_palindrome_symmetric_about_348": false,
+      "popcount": 7,
+      "sat": false,
+      "zero_excluded": true
+    },
+    {
+      "allowed_residues_mod_19": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        12,
+        13
+      ],
+      "covers_1_to_5": true,
+      "drat_proof_lines": 48789,
+      "lts_branch": "R3.H3 (solved)",
+      "mask": 12350,
+      "mod19_palindrome_symmetric_about_348": true,
+      "popcount": 7,
+      "sat": false,
+      "zero_excluded": true
+    },
+    {
+      "allowed_residues_mod_19": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        13,
+        14
+      ],
+      "covers_1_to_5": true,
+      "drat_proof_lines": 122387,
+      "lts_branch": "R3.H3 (solved)",
+      "mask": 25662,
+      "mod19_palindrome_symmetric_about_348": false,
+      "popcount": 8,
+      "sat": false,
+      "zero_excluded": true
+    },
+    {
+      "allowed_residues_mod_19": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        11,
+        14,
+        15
+      ],
+      "covers_1_to_5": true,
+      "drat_proof_lines": 1311450,
+      "lts_branch": "R3.H4 (open)",
+      "mask": 52286,
+      "mod19_palindrome_symmetric_about_348": true,
+      "popcount": 9,
+      "sat": false,
+      "zero_excluded": true
+    },
+    {
+      "allowed_residues_mod_19": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        17
+      ],
+      "covers_1_to_5": true,
+      "drat_proof_lines": 50015,
+      "lts_branch": "R3.H3 (solved)",
+      "mask": 131390,
+      "mod19_palindrome_symmetric_about_348": true,
+      "popcount": 7,
+      "sat": false,
+      "zero_excluded": true
+    }
+  ],
+  "title": "Green14.W_3_19 Period-19 Residue Masks Complete UNSAT & DRAT Proofs"
+}

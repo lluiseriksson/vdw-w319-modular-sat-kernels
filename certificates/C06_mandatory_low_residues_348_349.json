@@ -1,0 +1,159 @@
+{
+  "certificate_id": "C06",
+  "forced_residues_348": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "forced_residues_349": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "new_residue_at_349": [
+    6
+  ],
+  "records": [
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": true,
+      "forced_in_349": true,
+      "r": 0,
+      "r_plus_18_mul_19": 342
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": true,
+      "forced_in_349": true,
+      "r": 1,
+      "r_plus_18_mul_19": 343
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": true,
+      "forced_in_349": true,
+      "r": 2,
+      "r_plus_18_mul_19": 344
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": true,
+      "forced_in_349": true,
+      "r": 3,
+      "r_plus_18_mul_19": 345
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": true,
+      "forced_in_349": true,
+      "r": 4,
+      "r_plus_18_mul_19": 346
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": true,
+      "forced_in_349": true,
+      "r": 5,
+      "r_plus_18_mul_19": 347
+    },
+    {
+      "boundary_new_at_349": true,
+      "forced_in_348": false,
+      "forced_in_349": true,
+      "r": 6,
+      "r_plus_18_mul_19": 348
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 7,
+      "r_plus_18_mul_19": 349
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 8,
+      "r_plus_18_mul_19": 350
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 9,
+      "r_plus_18_mul_19": 351
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 10,
+      "r_plus_18_mul_19": 352
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 11,
+      "r_plus_18_mul_19": 353
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 12,
+      "r_plus_18_mul_19": 354
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 13,
+      "r_plus_18_mul_19": 355
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 14,
+      "r_plus_18_mul_19": 356
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 15,
+      "r_plus_18_mul_19": 357
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 16,
+      "r_plus_18_mul_19": 358
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 17,
+      "r_plus_18_mul_19": 359
+    },
+    {
+      "boundary_new_at_349": false,
+      "forced_in_348": false,
+      "forced_in_349": false,
+      "r": 18,
+      "r_plus_18_mul_19": 360
+    }
+  ],
+  "title": "Period-19 Step Progression Residue Forcing on [0..347] vs [0..348]"
+}
